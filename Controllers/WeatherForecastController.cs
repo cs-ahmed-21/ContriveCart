@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace ContriveCart.API.Controllers;
+namespace KilterCart.API.Controllers;
 
 [ApiController]
 [Route("[controller]")]

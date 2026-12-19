@@ -1,4 +1,4 @@
-namespace ContriveCart.API;
+namespace KilterCart.API;
 
 public class WeatherForecast
 {

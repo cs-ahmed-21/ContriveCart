@@ -1,6 +1,6 @@
-@ContriveCart.API_HostAddress = http://localhost:5048
+@KilterCart.API_HostAddress = http://localhost:5048
 
-GET {{ContriveCart.API_HostAddress}}/weatherforecast/
+GET {{KilterCart.API_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
